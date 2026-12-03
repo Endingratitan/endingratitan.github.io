@@ -4,9 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Endingratitan</title>
+
+    <script src="assets/js/time.js"></script>
 </head>
 <body>
-    <h1>Endingratiatan</h1>
+    <h1>Endingratitan</h1>
     <br>
     <h2>欢迎</h2>
     <nav>
@@ -14,6 +16,14 @@
             <li><a href="index.html">En</a></li>
             <li><a href="index.zh.html">Zh</a></li>
         </ul>
+    </nav>
+    <p>欢迎访问此站点于时间 <span id="datetime"></span></p>
+    <script>
+        setInterval(function() {
+            document.getElementById('datetime').textContent = getDate();
+        }, 1000);
+    </script>
+    <br>
     好吧，我的确不知道为什么我不去做更漂亮的主页。但是这样古朴的html页我觉得挺好看的。还会喜欢这样的手搓的感觉。
     <br>
     <p style="text-align: center; font-size: 32px; font-family: '隶书'">我应该多写一些东西的，但是我不知道些什么了，再这样下去我会疯掉的啊啊啊</p>

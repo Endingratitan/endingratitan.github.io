@@ -4,9 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Endingratitan</title>
+
+    <script src="assets/js/time.js"></script>
 </head>
 <body>
-    <h1>Endingratiatan</h1>
+    <h1>Endingratitan</h1>
     <br>
     <h2>welcome</h2>
     <nav>
@@ -14,6 +16,14 @@
             <li><a href="index.html">En</a></li>
             <li><a href="index.zh.html">Zh</a></li>
         </ul>
+    </nav>
+    <p>Welcome visit this site at <span id="datetime"></span></p>
+    <script>
+        setInterval(function() {
+            document.getElementById('datetime').textContent = getDate();
+        }, 1000);
+    </script>
+    <br>
     maybe I should make a more beautiful homepage
     <br>
     maybe I'll put some articles or something here in the future.
